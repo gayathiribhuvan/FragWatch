@@ -118,11 +118,10 @@ Combines current fragmentation, predicted trajectory, number of scattered free b
 
 ## 📸 Screenshots
 
-> *Add screenshots here after running the app*
 
 | Memory Map | Intelligence Panel |
 |---|---|
-| *(screenshot)* | *(screenshot)* |
+| ![Memory Map](assets/memory_map.png) | ![Intelligence](assets/intelligence_panel.png) |
 
 ---
 
